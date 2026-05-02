@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>KING Hardscapes &amp; Paver Supply — Wholesale Paver Distributor | St. Augustine, FL</title>
+<meta name="description" content="KING Hardscapes &amp; Paver Supply — wholesale paver and hardscape distributor serving contractors and developers in Northeast Florida. Belgard, Premier Hardscapes, Artistic Paver Supply. 25 Missouri Ave, St. Augustine, FL 32084." />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  /* ---------- Reset & base ---------- */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #2a2520;
+    background: #f7f3ec;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+  :root {
+    --sand: #c9a878;
+    --sand-light: #e6d5b8;
+    --cream: #f7f3ec;
+    --stone: #8a7d6c;
+    --charcoal: #1f1b16;
+    --ink: #2a2520;
+    --accent: #8b4513;
+    --gold: #b8893d;
+  }
+
+  /* ---------- Layout ---------- */
+  .container { max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+  @media (max-width: 640px) { .container { padding: 0 20px; } }
+
+  section { padding: 120px 0; position: relative; }
+  @media (max-width: 768px) { section { padding: 80px 0; } }
+
+  .eyebrow {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: var(--gold);
+    margin-bottom: 20px;
+    display: inline-block;
+  }
+  h1, h2, h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; letter-spacing: -0.01em; line-height: 1.1; }
+  h2 { font-size: clamp(2.4rem, 5vw, 4rem); margin-bottom: 24px; }
+  h3 { font-size: clamp(1.5rem, 2.5vw, 2rem); }
+
+  .lead { font-size: 1.15rem; color: var(--stone); max-width: 640px; }
+
+  /* ---------- Nav ---------- */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    padding: 24px 0;
+    transition: all 0.4s ease;
+    background: transparent;
+  }
+  nav.scrolled {
+    background: rgba(247, 243, 236, 0.96);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 16px 0;
+    box-shadow: 0 1px 0 rgba(31, 27, 22, 0.06);
+  }
+  .nav-inner { display: flex; justify-content: space-between; align-items: center; }
+  .logo {
+    display: flex; align-items: center; gap: 12px;
+    color: var(--cream);
+    transition: color 0.3s ease;
+  }
+  nav.scrolled .logo { color: var(--charcoal); }
+  .logo-mark {
+    width: 42px; height: 42px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .logo-text { display: flex; flex-direction: column; line-height: 1; }
+  .logo-text .brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px; font-weight: 600; letter-spacing: 0.18em;
+  }
+  .logo-text .sub {
+    font-size: 9px; letter-spacing: 0.3em; text-transform: uppercase;
+    margin-top: 4px; opacity: 0.85;
+  }
+  .nav-links { display: flex; gap: 40px; align-items: center; }
+  .nav-links a {
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: var(--cream);
+    transition: color 0.3s ease, opacity 0.3s ease;
+    opacity: 0.9;
+  }
+  .nav-links a:hover { opacity: 1; }
+  nav.scrolled .nav-links a { color: var(--charcoal); }
+  .nav-cta {
+    padding: 10px 22px;
+    border: 1px solid rgba(247, 243, 236, 0.4);
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+  nav.scrolled .nav-cta { border-color: var(--charcoal); }
+  .nav-cta:hover { background: var(--cream); color: var(--charcoal) !important; }
+  nav.scrolled .nav-cta:hover { background: var(--charcoal); color: var(--cream) !important; }
+
+  .menu-toggle { display: none; color: var(--cream); }
+  nav.scrolled .menu-toggle { color: var(--charcoal); }
+
+  @media (max-width: 880px) {
+    .nav-links {
+      display: none;
+      position: absolute;
+      top: 100%; left: 0; right: 0;
+      flex-direction: column;
+      align-items: stretch;
+      background: rgba(31, 27, 22, 0.98);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 24px 32px 32px;
+      gap: 4px;
+      border-top: 1px solid rgba(247, 243, 236, 0.08);
+    }
+    .nav-links.open { display: flex; }
+    .nav-links a {
+      color: var(--cream) !important;
+      padding: 14px 0;
+      font-size: 14px;
+      letter-spacing: 0.15em;
+      border-bottom: 1px solid rgba(247, 243, 236, 0.08);
+    }
+    .nav-links a:last-child { border-bottom: none; }
+    .nav-links .nav-cta {
+      margin-top: 12px;
+      border: 1px solid rgba(247, 243, 236, 0.4);
+      text-align: center;
+      padding: 14px 22px;
+    }
+    nav.scrolled .nav-links { background: rgba(31, 27, 22, 0.98); }
+    nav.scrolled .nav-links a { color: var(--cream) !important; }
+    .menu-toggle {
+      display: flex; align-items: center; justify-content: center;
+      width: 44px; height: 44px;
+      font-size: 22px;
+    }
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    min-height: 100vh;
+    min-height: 100svh;
+    background: linear-gradient(135deg, #2a2520 0%, #1f1b16 100%);
+    color: var(--cream);
+    display: flex; align-items: center;
+    position: relative;
+    padding: 120px 0 60px;
+    overflow: hidden;
+  }
+  @media (max-width: 640px) {
+    .hero { padding: 110px 0 80px; min-height: 92svh; }
+    .hero h1 { font-size: clamp(2.6rem, 11vw, 4rem); max-width: 100%; }
+    .hero p { font-size: 1rem; }
+    .hero-eyebrow { font-size: 11px; margin-bottom: 24px; }
+    .hero-actions { gap: 12px; }
+    .btn { padding: 14px 24px; font-size: 12px; }
+    .hero-actions .btn { flex: 1 1 auto; justify-content: center; min-width: 0; }
+    .hero-scroll { display: none; }
+  }
+  .hero::before {
+    content: ''; position: absolute; inset: 0;
+    background-image: url('images/IMG_1352.jpg');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.5;
+    z-index: 0;
+  }
+  .hero::after {
+    content: ''; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(31,27,22,0.55) 0%, rgba(31,27,22,0.3) 50%, rgba(31,27,22,0.85) 100%);
+    z-index: 1;
+  }
+  .hero-content { position: relative; z-index: 2; padding: 0 32px; max-width: 1280px; margin: 0 auto; width: 100%; }
+  .hero-eyebrow {
+    color: var(--sand);
+    font-size: 12px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    display: flex; align-items: center; gap: 16px;
+  }
+  .hero-eyebrow::before {
+    content: ''; display: block; width: 40px; height: 1px; background: var(--sand);
+  }
+  .hero h1 {
+    font-size: clamp(3rem, 8vw, 7rem);
+    font-weight: 500;
+    line-height: 0.95;
+    margin-bottom: 32px;
+    max-width: 14ch;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--sand);
+    font-weight: 400;
+  }
+  .hero p {
+    font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+    max-width: 560px;
+    color: rgba(247, 243, 236, 0.88);
+    margin-bottom: 48px;
+  }
+  .hero-actions { display: flex; gap: 20px; flex-wrap: wrap; }
+
+  .btn {
+    display: inline-flex; align-items: center; gap: 12px;
+    padding: 16px 32px;
+    font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500;
+    border: 1px solid var(--sand);
+    transition: all 0.3s ease;
+  }
+  .btn-primary { background: var(--sand); color: var(--charcoal); }
+  .btn-primary:hover { background: var(--gold); border-color: var(--gold); }
+  .btn-ghost { color: var(--cream); border-color: rgba(247, 243, 236, 0.4); }
+  .btn-ghost:hover { background: var(--cream); color: var(--charcoal); border-color: var(--cream); }
+
+  .hero-scroll {
+    position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%);
+    z-index: 2;
+    color: var(--cream);
+    font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase;
+    opacity: 0.7;
+    display: flex; flex-direction: column; align-items: center; gap: 12px;
+  }
+  .hero-scroll-line {
+    width: 1px; height: 40px; background: var(--cream); opacity: 0.5;
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+  @keyframes scrollPulse {
+    0%, 100% { transform: scaleY(1); opacity: 0.3; }
+    50% { transform: scaleY(1.3); opacity: 0.8; }
+  }
+
+  /* ---------- Intro / what we do ---------- */
+  .intro { background: var(--cream); }
+  .intro-grid {
+    display: grid; grid-template-columns: 1fr 1.1fr; gap: 100px; align-items: center;
+  }
+  @media (max-width: 880px) { .intro-grid { grid-template-columns: 1fr; gap: 60px; } }
+  .intro-text h2 { margin-bottom: 32px; }
+  .intro-text p { color: var(--stone); margin-bottom: 20px; font-size: 1.05rem; }
+  .intro-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 48px; padding-top: 48px; border-top: 1px solid rgba(31, 27, 22, 0.1); }
+  .stat-num { font-family: 'Cormorant Garamond', serif; font-size: 2.6rem; font-weight: 500; color: var(--charcoal); line-height: 1; }
+  .stat-label { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--stone); margin-top: 8px; }
+  .intro-image {
+    aspect-ratio: 4/5;
+    background: var(--sand-light) url('images/IMG_1356.jpg') center/cover;
+    position: relative;
+  }
+  .intro-image::after {
+    content: ''; position: absolute; inset: 16px;
+    border: 1px solid rgba(247, 243, 236, 0.4);
+    pointer-events: none;
+  }
+
+  /* ---------- Offerings (what we have to offer) ---------- */
+  .offerings { background: #ede4d3; }
+  .offerings-header { display: flex; justify-content: space-between; align-items: end; margin-bottom: 64px; gap: 40px; flex-wrap: wrap; }
+  .offerings-header h2 { max-width: 16ch; }
+  .offer-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+  }
+  @media (max-width: 880px) { .offer-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 540px) { .offer-grid { grid-template-columns: 1fr; } }
+  .offer {
+    background: #fff;
+    padding: 36px 32px 32px;
+    border: 1px solid rgba(31, 27, 22, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    position: relative;
+  }
+  .offer:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 36px -12px rgba(31, 27, 22, 0.16);
+    border-color: var(--gold);
+  }
+  .offer-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.85rem;
+    color: var(--gold);
+    letter-spacing: 0.15em;
+    margin-bottom: 16px;
+    display: block;
+  }
+  .offer h3 { font-size: 1.4rem; margin-bottom: 10px; }
+  .offer p { font-size: 0.95rem; color: var(--stone); }
+
+  /* ---------- Brands ---------- */
+  .brands {
+    background: var(--charcoal);
+    color: var(--cream);
+  }
+  .brands-header { text-align: center; max-width: 720px; margin: 0 auto 80px; }
+  .brands-header h2 { color: var(--cream); }
+  .brands-header .lead { color: rgba(247, 243, 236, 0.7); margin: 0 auto; }
+  .brand-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px;
+    background: rgba(247, 243, 236, 0.08);
+  }
+  @media (max-width: 880px) { .brand-grid { grid-template-columns: 1fr; } }
+  .brand-card {
+    background: var(--charcoal);
+    padding: 56px 40px;
+    transition: background 0.4s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .brand-card:hover { background: #2a2520; }
+  .brand-card .badge {
+    font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 24px;
+  }
+  .brand-card h3 {
+    font-size: 2rem; color: var(--cream); margin-bottom: 16px;
+  }
+  .brand-card p {
+    color: rgba(247, 243, 236, 0.7); font-size: 0.98rem;
+  }
+
+  /* ---------- Gallery (centerpiece) ---------- */
+  .gallery { background: var(--cream); }
+  .gallery-header { display: flex; justify-content: space-between; align-items: end; margin-bottom: 56px; gap: 40px; flex-wrap: wrap; }
+  .gallery-header h2 { max-width: 18ch; }
+  .gallery-grid {
+    display: grid; grid-template-columns: repeat(6, 1fr);
+    grid-auto-rows: 220px; gap: 16px;
+  }
+  @media (max-width: 880px) {
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 200px; }
+  }
+  .gallery-item {
+    background-size: cover; background-position: center;
+    background-color: var(--sand-light);
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.5s ease;
+  }
+  .gallery-item::after {
+    content: ''; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(31,27,22,0) 50%, rgba(31,27,22,0.55) 100%);
+    opacity: 0; transition: opacity 0.4s ease;
+  }
+  .gallery-item:hover { transform: scale(1.01); }
+  .gallery-item:hover::after { opacity: 1; }
+  .gallery-item .caption {
+    position: absolute; left: 20px; right: 20px; bottom: 16px;
+    color: var(--cream);
+    font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+    opacity: 0; transform: translateY(8px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    z-index: 1;
+  }
+  .gallery-item:hover .caption { opacity: 1; transform: translateY(0); }
+
+  /* Asymmetric layout for richer feel */
+  .g1 { grid-column: span 3; grid-row: span 2; }
+  .g2 { grid-column: span 3; grid-row: span 1; }
+  .g3 { grid-column: span 2; grid-row: span 1; }
+  .g4 { grid-column: span 2; grid-row: span 2; }
+  .g5 { grid-column: span 2; grid-row: span 1; }
+  .g6 { grid-column: span 4; grid-row: span 1; }
+  @media (max-width: 880px) {
+    .g1, .g2, .g3, .g4, .g5, .g6 { grid-column: span 2; grid-row: span 1; }
+    .g1, .g4 { grid-row: span 2; }
+  }
+
+  /* ---------- Visit / contact ---------- */
+  .visit {
+    background: linear-gradient(135deg, var(--charcoal) 0%, #2a2520 100%);
+    color: var(--cream);
+  }
+  .visit-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
+  }
+  @media (max-width: 880px) { .visit-grid { grid-template-columns: 1fr; gap: 56px; } }
+  .visit h2 { color: var(--cream); }
+  .visit-text .lead { color: rgba(247, 243, 236, 0.75); margin-top: 24px; }
+  .visit-info {
+    margin-top: 48px;
+    display: flex; flex-direction: column; gap: 28px;
+    padding-top: 40px;
+    border-top: 1px solid rgba(247, 243, 236, 0.15);
+  }
+  .visit-info-row { display: grid; grid-template-columns: 120px 1fr; gap: 24px; align-items: start; }
+  @media (max-width: 540px) { .visit-info-row { grid-template-columns: 1fr; gap: 6px; } }
+  .visit-info-row .label {
+    font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase;
+    color: var(--gold); padding-top: 6px;
+  }
+  .visit-info-row .value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    color: var(--cream);
+    line-height: 1.4;
+  }
+  .visit-info-row .value a { transition: color 0.2s ease; }
+  .visit-info-row .value a:hover { color: var(--sand); }
+  .map-wrap {
+    aspect-ratio: 4/5;
+    overflow: hidden;
+    border: 1px solid rgba(247, 243, 236, 0.15);
+    background: #2a2520;
+  }
+  .map-wrap iframe { width: 100%; height: 100%; border: 0; filter: grayscale(0.3) contrast(1.05) brightness(0.95); }
+
+  /* ---------- Footer ---------- */
+  footer {
+    background: #16130f;
+    color: rgba(247, 243, 236, 0.6);
+    padding: 48px 0;
+    font-size: 0.9rem;
+  }
+  .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+  footer .logo-text .brand { font-size: 16px; }
+  footer .logo-text .sub { font-size: 8px; }
+  footer .logo { color: rgba(247, 243, 236, 0.85); }
+
+  /* ---------- Reveal animation ---------- */
+  .reveal {
+    opacity: 0; transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ---------- Lightbox ---------- */
+  .lightbox {
+    position: fixed; inset: 0; z-index: 200;
+    background: rgba(15, 12, 9, 0.92);
+    display: none;
+    align-items: center; justify-content: center;
+    padding: 40px;
+    cursor: zoom-out;
+  }
+  @media (max-width: 640px) { .lightbox { padding: 16px; } }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 90vw; max-height: 90vh; box-shadow: 0 30px 80px rgba(0,0,0,0.5); }
+  .lightbox-close {
+    position: absolute; top: 24px; right: 32px;
+    color: var(--cream); font-size: 28px; line-height: 1;
+    background: none; border: none; cursor: pointer; opacity: 0.7;
+  }
+  .lightbox-close:hover { opacity: 1; }
+</style>
+</head>
+<body>
+
+<!-- ============== NAV ============== -->
+<nav id="nav">
+  <div class="container nav-inner">
+    <a href="#" class="logo" aria-label="KING Hardscapes home">
+      <span class="logo-mark">
+        <svg viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg" width="42" height="42" aria-hidden="true">
+          <g fill="currentColor">
+            <path d="M6 16 L10 26 L14 19 L17 27 L21 17 L25 27 L28 19 L32 26 L36 16 L34 30 L8 30 Z" stroke="currentColor" stroke-width="0.5" stroke-linejoin="round"/>
+            <circle cx="6" cy="14" r="2"/>
+            <circle cx="21" cy="14" r="2"/>
+            <circle cx="36" cy="14" r="2"/>
+            <rect x="8" y="32" width="26" height="2"/>
+          </g>
+        </svg>
+      </span>
+      <span class="logo-text">
+        <span class="brand">KING</span>
+        <span class="sub">Hardscapes &amp; Paver Supply</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="#what-we-do">What We Do</a>
+      <a href="#offerings">What We Offer</a>
+      <a href="#brands">Brands</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit" class="nav-cta">Visit Us</a>
+    </div>
+    <button class="menu-toggle" aria-label="Open menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+  </div>
+</nav>
+
+<!-- ============== HERO ============== -->
+<header class="hero">
+  <div class="hero-content">
+    <div class="hero-eyebrow">St. Augustine, Florida · Wholesale Distributor</div>
+    <h1>Pavers &amp; hardscape,<br/><em>built for the trade.</em></h1>
+    <p>KING Hardscapes &amp; Paver Supply stocks the brands and materials Northeast Florida contractors and developers depend on — Belgard, Premier Hardscapes, and Artistic Paver Supply, plus the base, sand, and concrete that finish the job.</p>
+    <div class="hero-actions">
+      <a href="#gallery" class="btn btn-primary">See the Yard →</a>
+      <a href="#visit" class="btn btn-ghost">Visit Us</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <span class="hero-scroll-line"></span>
+  </div>
+</header>
+
+<!-- ============== INTRO / WHAT WE DO ============== -->
+<section class="intro" id="what-we-do">
+  <div class="container">
+    <div class="intro-grid">
+      <div class="intro-text reveal">
+        <span class="eyebrow">What We Do</span>
+        <h2>A trade-focused distributor — built for the people who build.</h2>
+        <p>KING Hardscapes &amp; Paver Supply is a wholesale supply yard serving contractors, developers, landscape pros, and hardscape installers across Northeast Florida. We don't install — we stock. That means our entire operation is dialed for one thing: getting the right material on your truck, on schedule, in the volume you need.</p>
+        <p>From full-pallet brand-name pavers to the bagged sand and base that pull the job together, we're a one-stop pickup for the trade.</p>
+        <div class="intro-stats">
+          <div>
+            <div class="stat-num">3</div>
+            <div class="stat-label">Premier Brands</div>
+          </div>
+          <div>
+            <div class="stat-num">B2B</div>
+            <div class="stat-label">Trade Focused</div>
+          </div>
+          <div>
+            <div class="stat-num">100%</div>
+            <div class="stat-label">Hardscape</div>
+          </div>
+        </div>
+      </div>
+      <div class="intro-image reveal" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== OFFERINGS ============== -->
+<section class="offerings" id="offerings">
+  <div class="container">
+    <div class="offerings-header reveal">
+      <div>
+        <span class="eyebrow">What We Offer</span>
+        <h2>Everything for the hardscape, stocked in volume.</h2>
+      </div>
+      <p class="lead">From the foundation up — pavers, walls, edging, and the base materials that hold a job together. Pickup or delivery.</p>
+    </div>
+    <div class="offer-grid">
+      <article class="offer reveal">
+        <span class="offer-num">01</span>
+        <h3>Pavers</h3>
+        <p>Concrete pavers in a full range of profiles, colors and finishes — from Belgard, Premier Hardscapes, and Artistic Paver Supply.</p>
+      </article>
+      <article class="offer reveal">
+        <span class="offer-num">02</span>
+        <h3>Wall Blocks</h3>
+        <p>Modular retaining wall and freestanding wall block systems — for grade changes, planters, columns, and seat walls.</p>
+      </article>
+      <article class="offer reveal">
+        <span class="offer-num">03</span>
+        <h3>Wall Caps</h3>
+        <p>Coordinated caps to finish retaining and freestanding walls cleanly — multiple profiles and color matches.</p>
+      </article>
+      <article class="offer reveal">
+        <span class="offer-num">04</span>
+        <h3>Coping</h3>
+        <p>Pool coping and edge coping in finishes designed to pair with the paver lines we carry — bullnose and square profiles.</p>
+      </article>
+      <article class="offer reveal">
+        <span class="offer-num">05</span>
+        <h3>Paver Sand</h3>
+        <p>Joint sand and bedding sand by the bag or bulk — the right grade for proper installation and lockup.</p>
+      </article>
+      <article class="offer reveal">
+        <span class="offer-num">06</span>
+        <h3>Paver Base</h3>
+        <p>Compactable base aggregate for paver and wall installations — sized and graded for hardscape work.</p>
+      </article>
+      <article class="offer reveal">
+        <span class="offer-num">07</span>
+        <h3>Portland Concrete</h3>
+        <p>Bagged Portland cement for setting, bonding, and on-site mix work. Stocked and ready for pickup.</p>
+      </article>
+      <article class="offer reveal">
+        <span class="offer-num">08</span>
+        <h3>Pickup &amp; Delivery</h3>
+        <p>Drive in and load up, or schedule a delivery to the jobsite. Call ahead for full-pallet pulls.</p>
+      </article>
+      <article class="offer reveal">
+        <span class="offer-num">09</span>
+        <h3>Trade Pricing</h3>
+        <p>Wholesale pricing for licensed contractors, developers, and landscape professionals. Set up an account by phone.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============== BRANDS ============== -->
+<section class="brands" id="brands">
+  <div class="container">
+    <div class="brands-header reveal">
+      <span class="eyebrow">The Brands We Carry</span>
+      <h2>The names the trade trusts.</h2>
+      <p class="lead">We stock the lines Florida's top hardscape professionals specify — selected for craftsmanship, durability, and consistency on the truck.</p>
+    </div>
+    <div class="brand-grid">
+      <div class="brand-card reveal">
+        <div class="badge">Distributor</div>
+        <h3>Belgard</h3>
+        <p>The industry benchmark. Engineered concrete pavers and wall systems with the look and feel of natural stone — built to handle Florida sun, salt, and storm.</p>
+      </div>
+      <div class="brand-card reveal">
+        <div class="badge">Distributor</div>
+        <h3>Premier Hardscapes</h3>
+        <p>Premium pavers and wall products with a focus on architectural finish and modern color palettes. Dialed for high-end residential and commercial work.</p>
+      </div>
+      <div class="brand-card reveal">
+        <div class="badge">Distributor</div>
+        <h3>Artistic Paver Supply</h3>
+        <p>Florida-made, Florida-tough. Crafted in the Sunshine State with deep color saturation and elegant profiles designed for coastal living.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== GALLERY ============== -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="gallery-header reveal">
+      <div>
+        <span class="eyebrow">The Yard</span>
+        <h2>Inventory you can see, stocked deep.</h2>
+      </div>
+      <p class="lead">A working yard — pallet after pallet of premium hardscape, ready for pickup or delivery. Click any photo to enlarge.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item g1 reveal" style="background-image: url('images/IMG_1352.jpg');" data-full="images/IMG_1352.jpg">
+        <span class="caption">Full pallets · Architectural pavers</span>
+      </div>
+      <div class="gallery-item g2 reveal" style="background-image: url('images/IMG_1356.jpg');" data-full="images/IMG_1356.jpg">
+        <span class="caption">Tan pavers · Strapped &amp; ready</span>
+      </div>
+      <div class="gallery-item g3 reveal" style="background-image: url('images/IMG_1349.jpg');" data-full="images/IMG_1349.jpg">
+        <span class="caption">Mixed charcoal &amp; sand</span>
+      </div>
+      <div class="gallery-item g4 reveal" style="background-image: url('images/IMG_1350.jpg');" data-full="images/IMG_1350.jpg">
+        <span class="caption">Architectural slab pavers</span>
+      </div>
+      <div class="gallery-item g5 reveal" style="background-image: url('images/IMG_1354.jpg');" data-full="images/IMG_1354.jpg">
+        <span class="caption">Multi-color blends</span>
+      </div>
+      <div class="gallery-item g6 reveal" style="background-image: url('images/IMG_1355.jpg');" data-full="images/IMG_1355.jpg">
+        <span class="caption">Wrapped pallet · Pickup ready</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== VISIT ============== -->
+<section class="visit" id="visit">
+  <div class="container">
+    <div class="visit-grid">
+      <div class="visit-text reveal">
+        <span class="eyebrow">Visit the Yard</span>
+        <h2>Come see the inventory in person.</h2>
+        <p class="lead">Drop in to walk the yard, talk product with our team, or pick up an order. Contractors, developers, and trade pros — call ahead for full-pallet quantities or delivery scheduling.</p>
+        <div class="visit-info">
+          <div class="visit-info-row">
+            <div class="label">Address</div>
+            <div class="value">
+              <a href="https://maps.google.com/?q=25+Missouri+Avenue+St+Augustine+FL+32084" target="_blank" rel="noopener">
+                25 Missouri Avenue<br/>St. Augustine, FL 32084
+              </a>
+            </div>
+          </div>
+          <div class="visit-info-row">
+            <div class="label">Phone</div>
+            <div class="value"><a href="tel:+19044140837">(904) 414-0837</a></div>
+          </div>
+          <div class="visit-info-row">
+            <div class="label">Trade</div>
+            <div class="value">Contractors &amp; developers welcome.<br/><span style="font-size: 0.95rem; color: rgba(247,243,236,0.65);">Call ahead for full-pallet quantities.</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="map-wrap reveal">
+        <iframe
+          src="https://www.google.com/maps?q=25+Missouri+Avenue+St+Augustine+FL+32084&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="KING Hardscapes location map">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer>
+  <div class="container footer-inner">
+    <a href="#" class="logo">
+      <span class="logo-mark">
+        <svg viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg" width="32" height="32" aria-hidden="true">
+          <g fill="currentColor">
+            <path d="M6 16 L10 26 L14 19 L17 27 L21 17 L25 27 L28 19 L32 26 L36 16 L34 30 L8 30 Z" stroke="currentColor" stroke-width="0.5" stroke-linejoin="round"/>
+            <circle cx="6" cy="14" r="2"/>
+            <circle cx="21" cy="14" r="2"/>
+            <circle cx="36" cy="14" r="2"/>
+            <rect x="8" y="32" width="26" height="2"/>
+          </g>
+        </svg>
+      </span>
+      <span class="logo-text">
+        <span class="brand">KING</span>
+        <span class="sub">Hardscapes &amp; Paver Supply</span>
+      </span>
+    </a>
+    <div>25 Missouri Ave, St. Augustine FL 32084 · (904) 414-0837</div>
+    <div>© <span id="yr"></span> KING Hardscapes &amp; Paver Supply</div>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" onclick="document.getElementById('lightbox').classList.remove('open')">
+  <button class="lightbox-close" aria-label="Close">×</button>
+  <img id="lightbox-img" alt="" />
+</div>
+
+<script>
+  // Year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Nav scroll state
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Close mobile menu on link tap
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    a.addEventListener('click', () => document.querySelector('.nav-links').classList.remove('open'));
+  });
+
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Lightbox
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightbox-img');
+  document.querySelectorAll('.gallery-item').forEach(item => {
+    item.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const src = item.getAttribute('data-full');
+      if (!src) return;
+      lbImg.src = src;
+      lb.classList.add('open');
+    });
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') lb.classList.remove('open');
+  });
+</script>
+
+</body>
+</html>
